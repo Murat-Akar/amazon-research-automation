@@ -1,0 +1,43 @@
+# Environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Data — personal research data and outputs
+data/database.sqlite
+data/logs/
+data/exports/
+data/screenshots/
+data/xray_results/
+data/product_queue.json
+data/research_tracker.json
+data/research_tracker.xlsx
+
+# Browser automation
+browser-data/
+*.crx
+
+# Node
+node_modules/
+frontend/dist/
+
+# Claude Code
+.claude/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

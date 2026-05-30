@@ -1,0 +1,695 @@
+{
+  "extracted_at": "2026-04-05T13:57:43.700451",
+  "categories": {
+    "Amazon Devices & Accessories": {
+      "url": "https://www.amazon.com/gp/new-releases/amazon-devices/ref=zg_bsnr_nav_amazon-devices_0",
+      "subcategories": {
+        "Amazon Device Accessories": "https://www.amazon.com/gp/new-releases/amazon-devices/370783011/ref=zg_bsnr_nav_amazon-devices_1",
+        "Amazon Device Subscriptions": "https://www.amazon.com/gp/new-releases/amazon-devices/121475272011/ref=zg_bsnr_nav_amazon-devices_1",
+        "Amazon Devices": "https://www.amazon.com/gp/new-releases/amazon-devices/2102313011/ref=zg_bsnr_nav_amazon-devices_1"
+      }
+    },
+    "Amazon Renewed": {
+      "url": "https://www.amazon.com/gp/new-releases/amazon-renewed/ref=zg_bsnr_nav_amazon-renewed_0",
+      "subcategories": {
+        "Renewed Automotive": "https://www.amazon.com/gp/new-releases/amazon-renewed/24430048011/ref=zg_bsnr_nav_amazon-renewed_1",
+        "Renewed Camera & Photo": "https://www.amazon.com/gp/new-releases/amazon-renewed/17871145011/ref=zg_bsnr_nav_amazon-renewed_1",
+        "Renewed Computers & Accessories": "https://www.amazon.com/gp/new-releases/amazon-renewed/17871138011/ref=zg_bsnr_nav_amazon-renewed_1",
+        "Renewed Headphones": "https://www.amazon.com/gp/new-releases/amazon-renewed/17871147011/ref=zg_bsnr_nav_amazon-renewed_1",
+        "Renewed Home & Kitchen": "https://www.amazon.com/gp/new-releases/amazon-renewed/17871150011/ref=zg_bsnr_nav_amazon-renewed_1",
+        "Renewed Home Entertainment": "https://www.amazon.com/gp/new-releases/amazon-renewed/17871148011/ref=zg_bsnr_nav_amazon-renewed_1",
+        "Renewed Laptops": "https://www.amazon.com/gp/new-releases/amazon-renewed/21614632011/ref=zg_bsnr_nav_amazon-renewed_1",
+        "Renewed Musical Instruments": "https://www.amazon.com/gp/new-releases/amazon-renewed/17871157011/ref=zg_bsnr_nav_amazon-renewed_1",
+        "Renewed Office Products": "https://www.amazon.com/gp/new-releases/amazon-renewed/17871156011/ref=zg_bsnr_nav_amazon-renewed_1",
+        "Renewed Patio, Lawn & Garden": "https://www.amazon.com/gp/new-releases/amazon-renewed/17871155011/ref=zg_bsnr_nav_amazon-renewed_1",
+        "Renewed Portable Bluetooth Speakers": "https://www.amazon.com/gp/new-releases/amazon-renewed/17871154011/ref=zg_bsnr_nav_amazon-renewed_1",
+        "Renewed Smartphones": "https://www.amazon.com/gp/new-releases/amazon-renewed/17871142011/ref=zg_bsnr_nav_amazon-renewed_1",
+        "Renewed Smartwatches": "https://www.amazon.com/gp/new-releases/amazon-renewed/18730483011/ref=zg_bsnr_nav_amazon-renewed_1",
+        "Renewed Sports & Outdoors": "https://www.amazon.com/gp/new-releases/amazon-renewed/17939807011/ref=zg_bsnr_nav_amazon-renewed_1",
+        "Renewed Tablets": "https://www.amazon.com/gp/new-releases/amazon-renewed/17871139011/ref=zg_bsnr_nav_amazon-renewed_1",
+        "Renewed Tools & Home Improvement": "https://www.amazon.com/gp/new-releases/amazon-renewed/17871151011/ref=zg_bsnr_nav_amazon-renewed_1",
+        "Renewed Video Game Consoles & Accessories": "https://www.amazon.com/gp/new-releases/amazon-renewed/17871146011/ref=zg_bsnr_nav_amazon-renewed_1"
+      }
+    },
+    "Appliances": {
+      "url": "https://www.amazon.com/gp/new-releases/appliances/ref=zg_bsnr_nav_appliances_0",
+      "subcategories": {
+        "Appliance Warranties": "https://www.amazon.com/gp/new-releases/appliances/2242350011/ref=zg_bsnr_nav_appliances_1",
+        "Cooktops": "https://www.amazon.com/gp/new-releases/appliances/3741261/ref=zg_bsnr_nav_appliances_1",
+        "Dishwashers": "https://www.amazon.com/gp/new-releases/appliances/3741271/ref=zg_bsnr_nav_appliances_1",
+        "Freezers": "https://www.amazon.com/gp/new-releases/appliances/3741331/ref=zg_bsnr_nav_appliances_1",
+        "Ice Makers": "https://www.amazon.com/gp/new-releases/appliances/2399939011/ref=zg_bsnr_nav_appliances_1",
+        "Range Hoods": "https://www.amazon.com/gp/new-releases/appliances/3741441/ref=zg_bsnr_nav_appliances_1",
+        "Ranges": "https://www.amazon.com/gp/new-releases/appliances/3741411/ref=zg_bsnr_nav_appliances_1",
+        "Refrigerators": "https://www.amazon.com/gp/new-releases/appliances/3741361/ref=zg_bsnr_nav_appliances_1",
+        "Wall Ovens": "https://www.amazon.com/gp/new-releases/appliances/3741481/ref=zg_bsnr_nav_appliances_1",
+        "Warming Drawers": "https://www.amazon.com/gp/new-releases/appliances/2399955011/ref=zg_bsnr_nav_appliances_1",
+        "Washers & Dryers": "https://www.amazon.com/gp/new-releases/appliances/2383576011/ref=zg_bsnr_nav_appliances_1",
+        "Wine Cellars": "https://www.amazon.com/gp/new-releases/appliances/3741521/ref=zg_bsnr_nav_appliances_1"
+      }
+    },
+    "Apps & Games": {
+      "url": "https://www.amazon.com/gp/new-releases/mobile-apps/ref=zg_bsnr_nav_mobile-apps_0",
+      "subcategories": {
+        "Books & Comics": "https://www.amazon.com/gp/new-releases/mobile-apps/9408444011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Business": "https://www.amazon.com/gp/new-releases/mobile-apps/10298305011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Communication": "https://www.amazon.com/gp/new-releases/mobile-apps/9408466011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Customization": "https://www.amazon.com/gp/new-releases/mobile-apps/9408481011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Education": "https://www.amazon.com/gp/new-releases/mobile-apps/9408490011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Finance": "https://www.amazon.com/gp/new-releases/mobile-apps/9408433011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Food & Drink": "https://www.amazon.com/gp/new-releases/mobile-apps/9408523011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Games": "https://www.amazon.com/gp/new-releases/mobile-apps/9209902011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Health & Fitness": "https://www.amazon.com/gp/new-releases/mobile-apps/9408749011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Kids": "https://www.amazon.com/gp/new-releases/mobile-apps/9408582011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Lifestyle": "https://www.amazon.com/gp/new-releases/mobile-apps/9408710011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Local": "https://www.amazon.com/gp/new-releases/mobile-apps/10298309011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Magazines": "https://www.amazon.com/gp/new-releases/mobile-apps/9408805011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Medical": "https://www.amazon.com/gp/new-releases/mobile-apps/10298306011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Movies & TV": "https://www.amazon.com/gp/new-releases/mobile-apps/9408765011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Music & Audio": "https://www.amazon.com/gp/new-releases/mobile-apps/9408771011/ref=zg_bsnr_nav_mobile-apps_1",
+        "News": "https://www.amazon.com/gp/new-releases/mobile-apps/9408802011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Novelty": "https://www.amazon.com/gp/new-releases/mobile-apps/9408852011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Photo & Video": "https://www.amazon.com/gp/new-releases/mobile-apps/9408874011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Productivity": "https://www.amazon.com/gp/new-releases/mobile-apps/9408449011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Reference": "https://www.amazon.com/gp/new-releases/mobile-apps/9408491011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Shopping": "https://www.amazon.com/gp/new-releases/mobile-apps/9408875011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Social": "https://www.amazon.com/gp/new-releases/mobile-apps/9408464011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Sports": "https://www.amazon.com/gp/new-releases/mobile-apps/9408876011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Transportation": "https://www.amazon.com/gp/new-releases/mobile-apps/10298308011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Travel": "https://www.amazon.com/gp/new-releases/mobile-apps/9408785011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Utilities": "https://www.amazon.com/gp/new-releases/mobile-apps/9408914011/ref=zg_bsnr_nav_mobile-apps_1",
+        "Weather": "https://www.amazon.com/gp/new-releases/mobile-apps/9408850011/ref=zg_bsnr_nav_mobile-apps_1"
+      }
+    },
+    "Arts, Crafts & Sewing": {
+      "url": "https://www.amazon.com/gp/new-releases/arts-crafts/ref=zg_bsnr_nav_arts-crafts_0",
+      "subcategories": {
+        "Beading & Jewelry Making": "https://www.amazon.com/gp/new-releases/arts-crafts/12896081/ref=zg_bsnr_nav_arts-crafts_1",
+        "Craft Supplies": "https://www.amazon.com/gp/new-releases/arts-crafts/378733011/ref=zg_bsnr_nav_arts-crafts_1",
+        "Fabric": "https://www.amazon.com/gp/new-releases/arts-crafts/12899121/ref=zg_bsnr_nav_arts-crafts_1",
+        "Fabric Painting & Dyeing": "https://www.amazon.com/gp/new-releases/arts-crafts/12896841/ref=zg_bsnr_nav_arts-crafts_1",
+        "Knitting & Crochet": "https://www.amazon.com/gp/new-releases/arts-crafts/12897221/ref=zg_bsnr_nav_arts-crafts_1",
+        "Needlework": "https://www.amazon.com/gp/new-releases/arts-crafts/2237329011/ref=zg_bsnr_nav_arts-crafts_1",
+        "Organization & Storage": "https://www.amazon.com/gp/new-releases/arts-crafts/2237594011/ref=zg_bsnr_nav_arts-crafts_1",
+        "Painting, Drawing & Art Supplies": "https://www.amazon.com/gp/new-releases/arts-crafts/2747968011/ref=zg_bsnr_nav_arts-crafts_1",
+        "Photo Transfer & Coloring Supplies": "https://www.amazon.com/gp/new-releases/arts-crafts/12898411/ref=zg_bsnr_nav_arts-crafts_1",
+        "Printmaking": "https://www.amazon.com/gp/new-releases/arts-crafts/12898451/ref=zg_bsnr_nav_arts-crafts_1",
+        "Scrapbooking": "https://www.amazon.com/gp/new-releases/arts-crafts/12898821/ref=zg_bsnr_nav_arts-crafts_1",
+        "Sewing": "https://www.amazon.com/gp/new-releases/arts-crafts/12899091/ref=zg_bsnr_nav_arts-crafts_1",
+        "Thread & Floss": "https://www.amazon.com/gp/new-releases/arts-crafts/12897331/ref=zg_bsnr_nav_arts-crafts_1",
+        "Yarn": "https://www.amazon.com/gp/new-releases/arts-crafts/262625011/ref=zg_bsnr_nav_arts-crafts_1"
+      }
+    },
+    "Audible Books & Originals": {
+      "url": "https://www.amazon.com/gp/new-releases/audible/ref=zg_bsnr_nav_audible_0",
+      "subcategories": {
+        "Arts & Entertainment": "https://www.amazon.com/gp/new-releases/audible/18571910011/ref=zg_bsnr_nav_audible_1",
+        "Biographies & Memoirs": "https://www.amazon.com/gp/new-releases/audible/18571951011/ref=zg_bsnr_nav_audible_1",
+        "Business & Careers": "https://www.amazon.com/gp/new-releases/audible/18572029011/ref=zg_bsnr_nav_audible_1",
+        "Children's Audiobooks": "https://www.amazon.com/gp/new-releases/audible/18572091011/ref=zg_bsnr_nav_audible_1",
+        "Comedy & Humor": "https://www.amazon.com/gp/new-releases/audible/24427740011/ref=zg_bsnr_nav_audible_1",
+        "Computers & Technology": "https://www.amazon.com/gp/new-releases/audible/18573211011/ref=zg_bsnr_nav_audible_1",
+        "Education & Learning": "https://www.amazon.com/gp/new-releases/audible/18573267011/ref=zg_bsnr_nav_audible_1",
+        "Erotica": "https://www.amazon.com/gp/new-releases/audible/18573351011/ref=zg_bsnr_nav_audible_1",
+        "Health & Wellness": "https://www.amazon.com/gp/new-releases/audible/18573370011/ref=zg_bsnr_nav_audible_1",
+        "History": "https://www.amazon.com/gp/new-releases/audible/18573518011/ref=zg_bsnr_nav_audible_1",
+        "Home & Garden": "https://www.amazon.com/gp/new-releases/audible/18573701011/ref=zg_bsnr_nav_audible_1",
+        "LGBTQ+": "https://www.amazon.com/gp/new-releases/audible/18573743011/ref=zg_bsnr_nav_audible_1",
+        "Literature & Fiction": "https://www.amazon.com/gp/new-releases/audible/18574426011/ref=zg_bsnr_nav_audible_1",
+        "Money & Finance": "https://www.amazon.com/gp/new-releases/audible/18574547011/ref=zg_bsnr_nav_audible_1",
+        "Mystery, Thriller & Suspense": "https://www.amazon.com/gp/new-releases/audible/18574597011/ref=zg_bsnr_nav_audible_1",
+        "Politics & Social Sciences": "https://www.amazon.com/gp/new-releases/audible/18574641011/ref=zg_bsnr_nav_audible_1",
+        "Relationships, Parenting & Personal Development": "https://www.amazon.com/gp/new-releases/audible/18574784011/ref=zg_bsnr_nav_audible_1",
+        "Religion & Spirituality": "https://www.amazon.com/gp/new-releases/audible/18574839011/ref=zg_bsnr_nav_audible_1",
+        "Romance": "https://www.amazon.com/gp/new-releases/audible/18580518011/ref=zg_bsnr_nav_audible_1",
+        "Science & Engineering": "https://www.amazon.com/gp/new-releases/audible/18580540011/ref=zg_bsnr_nav_audible_1",
+        "Science Fiction & Fantasy": "https://www.amazon.com/gp/new-releases/audible/18580606011/ref=zg_bsnr_nav_audible_1",
+        "Sports & Outdoors": "https://www.amazon.com/gp/new-releases/audible/18580648011/ref=zg_bsnr_nav_audible_1",
+        "Teen & Young Adult": "https://www.amazon.com/gp/new-releases/audible/18580715011/ref=zg_bsnr_nav_audible_1",
+        "Travel & Tourism": "https://www.amazon.com/gp/new-releases/audible/18581095011/ref=zg_bsnr_nav_audible_1"
+      }
+    },
+    "Automotive": {
+      "url": "https://www.amazon.com/gp/new-releases/automotive/ref=zg_bsnr_nav_automotive_0",
+      "subcategories": {
+        "Car Care": "https://www.amazon.com/gp/new-releases/automotive/15718271/ref=zg_bsnr_nav_automotive_1",
+        "Exterior Accessories": "https://www.amazon.com/gp/new-releases/automotive/15857511/ref=zg_bsnr_nav_automotive_1",
+        "Interior Accessories": "https://www.amazon.com/gp/new-releases/automotive/15857501/ref=zg_bsnr_nav_automotive_1",
+        "Light & Lighting Accessories": "https://www.amazon.com/gp/new-releases/automotive/15736321/ref=zg_bsnr_nav_automotive_1",
+        "Motorcycle & ATV": "https://www.amazon.com/gp/new-releases/automotive/346333011/ref=zg_bsnr_nav_automotive_1",
+        "Oils & Fluids": "https://www.amazon.com/gp/new-releases/automotive/15718791/ref=zg_bsnr_nav_automotive_1",
+        "Paint & Paint Supplies": "https://www.amazon.com/gp/new-releases/automotive/13591416011/ref=zg_bsnr_nav_automotive_1",
+        "Performance Parts & Accessories": "https://www.amazon.com/gp/new-releases/automotive/15710351/ref=zg_bsnr_nav_automotive_1",
+        "RV Parts & Accessories": "https://www.amazon.com/gp/new-releases/automotive/2258019011/ref=zg_bsnr_nav_automotive_1",
+        "Replacement Parts": "https://www.amazon.com/gp/new-releases/automotive/15719731/ref=zg_bsnr_nav_automotive_1",
+        "Tools & Equipment": "https://www.amazon.com/gp/new-releases/automotive/15706941/ref=zg_bsnr_nav_automotive_1",
+        "Wheels & Tires": "https://www.amazon.com/gp/new-releases/automotive/15706571/ref=zg_bsnr_nav_automotive_1"
+      }
+    },
+    "Baby": {
+      "url": "https://www.amazon.com/gp/new-releases/baby-products/ref=zg_bsnr_nav_baby-products_0",
+      "subcategories": {
+        "Activity & Entertainment": "https://www.amazon.com/gp/new-releases/baby-products/239225011/ref=zg_bsnr_nav_baby-products_1",
+        "Baby Care": "https://www.amazon.com/gp/new-releases/baby-products/17720255011/ref=zg_bsnr_nav_baby-products_1",
+        "Car Seats": "https://www.amazon.com/gp/new-releases/baby-products/166835011/ref=zg_bsnr_nav_baby-products_1",
+        "Diapering": "https://www.amazon.com/gp/new-releases/baby-products/166764011/ref=zg_bsnr_nav_baby-products_1",
+        "Feeding": "https://www.amazon.com/gp/new-releases/baby-products/166777011/ref=zg_bsnr_nav_baby-products_1",
+        "For Moms": "https://www.amazon.com/gp/new-releases/baby-products/166804011/ref=zg_bsnr_nav_baby-products_1",
+        "Gifts": "https://www.amazon.com/gp/new-releases/baby-products/239226011/ref=zg_bsnr_nav_baby-products_1",
+        "Nursery": "https://www.amazon.com/gp/new-releases/baby-products/695338011/ref=zg_bsnr_nav_baby-products_1",
+        "Potty Training": "https://www.amazon.com/gp/new-releases/baby-products/166887011/ref=zg_bsnr_nav_baby-products_1",
+        "Safety": "https://www.amazon.com/gp/new-releases/baby-products/166863011/ref=zg_bsnr_nav_baby-products_1",
+        "Strollers": "https://www.amazon.com/gp/new-releases/baby-products/166842011/ref=zg_bsnr_nav_baby-products_1",
+        "Travel Gear": "https://www.amazon.com/gp/new-releases/baby-products/17726796011/ref=zg_bsnr_nav_baby-products_1"
+      }
+    },
+    "Beauty & Personal Care": {
+      "url": "https://www.amazon.com/gp/new-releases/beauty/ref=zg_bsnr_nav_beauty_0",
+      "subcategories": {
+        "Foot, Hand & Nail Care": "https://www.amazon.com/gp/new-releases/beauty/17242866011/ref=zg_bsnr_nav_beauty_1",
+        "Fragrance": "https://www.amazon.com/gp/new-releases/beauty/11056591/ref=zg_bsnr_nav_beauty_1",
+        "Gift Sets": "https://www.amazon.com/gp/new-releases/beauty/120225719011/ref=zg_bsnr_nav_beauty_1",
+        "Hair Care": "https://www.amazon.com/gp/new-releases/beauty/11057241/ref=zg_bsnr_nav_beauty_1",
+        "Makeup": "https://www.amazon.com/gp/new-releases/beauty/11058281/ref=zg_bsnr_nav_beauty_1",
+        "Salon & Spa Equipment": "https://www.amazon.com/gp/new-releases/beauty/15144566011/ref=zg_bsnr_nav_beauty_1",
+        "Tools & Accessories": "https://www.amazon.com/gp/new-releases/beauty/11062741/ref=zg_bsnr_nav_beauty_1"
+      }
+    },
+    "Books": {
+      "url": "https://www.amazon.com/gp/new-releases/books/ref=zg_bsnr_nav_books_0",
+      "subcategories": {
+        "Arts & Photography": "https://www.amazon.com/gp/new-releases/books/1/ref=zg_bsnr_nav_books_1",
+        "Biographies & Memoirs": "https://www.amazon.com/gp/new-releases/books/2/ref=zg_bsnr_nav_books_1",
+        "Business & Money": "https://www.amazon.com/gp/new-releases/books/3/ref=zg_bsnr_nav_books_1",
+        "Calendars": "https://www.amazon.com/gp/new-releases/books/3248857011/ref=zg_bsnr_nav_books_1",
+        "Children's Books": "https://www.amazon.com/gp/new-releases/books/4/ref=zg_bsnr_nav_books_1",
+        "Christian Books & Bibles": "https://www.amazon.com/gp/new-releases/books/12290/ref=zg_bsnr_nav_books_1",
+        "Comics & Graphic Novels": "https://www.amazon.com/gp/new-releases/books/4366/ref=zg_bsnr_nav_books_1",
+        "Computers & Technology": "https://www.amazon.com/gp/new-releases/books/5/ref=zg_bsnr_nav_books_1",
+        "Cookbooks, Food & Wine": "https://www.amazon.com/gp/new-releases/books/6/ref=zg_bsnr_nav_books_1",
+        "Crafts, Hobbies & Home": "https://www.amazon.com/gp/new-releases/books/48/ref=zg_bsnr_nav_books_1",
+        "Education & Teaching": "https://www.amazon.com/gp/new-releases/books/8975347011/ref=zg_bsnr_nav_books_1",
+        "Engineering & Transportation": "https://www.amazon.com/gp/new-releases/books/173507/ref=zg_bsnr_nav_books_1",
+        "Health, Fitness & Dieting": "https://www.amazon.com/gp/new-releases/books/10/ref=zg_bsnr_nav_books_1",
+        "History": "https://www.amazon.com/gp/new-releases/books/9/ref=zg_bsnr_nav_books_1",
+        "Humor & Entertainment": "https://www.amazon.com/gp/new-releases/books/86/ref=zg_bsnr_nav_books_1",
+        "Law": "https://www.amazon.com/gp/new-releases/books/10777/ref=zg_bsnr_nav_books_1",
+        "Lesbian, Gay, Bisexual & Transgender Books": "https://www.amazon.com/gp/new-releases/books/301889/ref=zg_bsnr_nav_books_1",
+        "Literature & Fiction": "https://www.amazon.com/gp/new-releases/books/17/ref=zg_bsnr_nav_books_1",
+        "Medical Books": "https://www.amazon.com/gp/new-releases/books/173514/ref=zg_bsnr_nav_books_1",
+        "Mystery, Thriller & Suspense": "https://www.amazon.com/gp/new-releases/books/18/ref=zg_bsnr_nav_books_1",
+        "Parenting & Relationships": "https://www.amazon.com/gp/new-releases/books/20/ref=zg_bsnr_nav_books_1",
+        "Politics & Social Sciences": "https://www.amazon.com/gp/new-releases/books/3377866011/ref=zg_bsnr_nav_books_1",
+        "Reference": "https://www.amazon.com/gp/new-releases/books/21/ref=zg_bsnr_nav_books_1",
+        "Religion & Spirituality": "https://www.amazon.com/gp/new-releases/books/22/ref=zg_bsnr_nav_books_1",
+        "Romance": "https://www.amazon.com/gp/new-releases/books/23/ref=zg_bsnr_nav_books_1",
+        "Science & Math": "https://www.amazon.com/gp/new-releases/books/75/ref=zg_bsnr_nav_books_1",
+        "Science Fiction & Fantasy": "https://www.amazon.com/gp/new-releases/books/25/ref=zg_bsnr_nav_books_1",
+        "Self-Help": "https://www.amazon.com/gp/new-releases/books/4736/ref=zg_bsnr_nav_books_1",
+        "Sports & Outdoors": "https://www.amazon.com/gp/new-releases/books/26/ref=zg_bsnr_nav_books_1",
+        "Teens": "https://www.amazon.com/gp/new-releases/books/28/ref=zg_bsnr_nav_books_1",
+        "Test Preparation": "https://www.amazon.com/gp/new-releases/books/5267710011/ref=zg_bsnr_nav_books_1",
+        "Travel": "https://www.amazon.com/gp/new-releases/books/27/ref=zg_bsnr_nav_books_1"
+      }
+    },
+    "Camera & Photo Products": {
+      "url": "https://www.amazon.com/gp/new-releases/photo/ref=zg_bsnr_nav_photo_0",
+      "subcategories": {
+        "Accessories": "https://www.amazon.com/gp/new-releases/photo/172435/ref=zg_bsnr_nav_photo_1",
+        "Bags & Cases": "https://www.amazon.com/gp/new-releases/photo/172437/ref=zg_bsnr_nav_photo_1",
+        "Binoculars & Scopes": "https://www.amazon.com/gp/new-releases/photo/499320/ref=zg_bsnr_nav_photo_1",
+        "Camcorders": "https://www.amazon.com/gp/new-releases/photo/172421/ref=zg_bsnr_nav_photo_1",
+        "DSLR Cameras": "https://www.amazon.com/gp/new-releases/photo/3017941/ref=zg_bsnr_nav_photo_1",
+        "Digital Picture Frames": "https://www.amazon.com/gp/new-releases/photo/525460/ref=zg_bsnr_nav_photo_1",
+        "Lenses": "https://www.amazon.com/gp/new-releases/photo/499248/ref=zg_bsnr_nav_photo_1",
+        "Point & Shoot Digital Cameras": "https://www.amazon.com/gp/new-releases/photo/330405011/ref=zg_bsnr_nav_photo_1",
+        "Surveillance Cameras": "https://www.amazon.com/gp/new-releases/photo/898400/ref=zg_bsnr_nav_photo_1"
+      }
+    },
+    "CDs & Vinyl": {
+      "url": "https://www.amazon.com/gp/new-releases/music/ref=zg_bsnr_nav_music_0",
+      "subcategories": {
+        "Alternative Rock": "https://www.amazon.com/gp/new-releases/music/30/ref=zg_bsnr_nav_music_1",
+        "Blues": "https://www.amazon.com/gp/new-releases/music/31/ref=zg_bsnr_nav_music_1",
+        "Broadway & Vocalists": "https://www.amazon.com/gp/new-releases/music/265640/ref=zg_bsnr_nav_music_1",
+        "Children's Music": "https://www.amazon.com/gp/new-releases/music/173425/ref=zg_bsnr_nav_music_1",
+        "Christian": "https://www.amazon.com/gp/new-releases/music/173429/ref=zg_bsnr_nav_music_1",
+        "Classic Rock": "https://www.amazon.com/gp/new-releases/music/67204/ref=zg_bsnr_nav_music_1",
+        "Classical": "https://www.amazon.com/gp/new-releases/music/85/ref=zg_bsnr_nav_music_1",
+        "Country": "https://www.amazon.com/gp/new-releases/music/16/ref=zg_bsnr_nav_music_1",
+        "Dance & Electronic": "https://www.amazon.com/gp/new-releases/music/7/ref=zg_bsnr_nav_music_1",
+        "Folk": "https://www.amazon.com/gp/new-releases/music/32/ref=zg_bsnr_nav_music_1",
+        "Gospel": "https://www.amazon.com/gp/new-releases/music/2231705011/ref=zg_bsnr_nav_music_1",
+        "Hard Rock & Metal": "https://www.amazon.com/gp/new-releases/music/67207/ref=zg_bsnr_nav_music_1",
+        "Indie & Lo-Fi": "https://www.amazon.com/gp/new-releases/music/468300/ref=zg_bsnr_nav_music_1",
+        "International Music": "https://www.amazon.com/gp/new-releases/music/33/ref=zg_bsnr_nav_music_1",
+        "Jazz": "https://www.amazon.com/gp/new-releases/music/34/ref=zg_bsnr_nav_music_1",
+        "Latin Music": "https://www.amazon.com/gp/new-releases/music/289122/ref=zg_bsnr_nav_music_1",
+        "Miscellaneous": "https://www.amazon.com/gp/new-releases/music/35/ref=zg_bsnr_nav_music_1",
+        "New Age": "https://www.amazon.com/gp/new-releases/music/36/ref=zg_bsnr_nav_music_1",
+        "Opera & Vocal": "https://www.amazon.com/gp/new-releases/music/84/ref=zg_bsnr_nav_music_1",
+        "Pop": "https://www.amazon.com/gp/new-releases/music/37/ref=zg_bsnr_nav_music_1",
+        "R&B": "https://www.amazon.com/gp/new-releases/music/39/ref=zg_bsnr_nav_music_1",
+        "Rap & Hip-Hop": "https://www.amazon.com/gp/new-releases/music/38/ref=zg_bsnr_nav_music_1",
+        "Rock": "https://www.amazon.com/gp/new-releases/music/40/ref=zg_bsnr_nav_music_1",
+        "Soundtracks": "https://www.amazon.com/gp/new-releases/music/42/ref=zg_bsnr_nav_music_1"
+      }
+    },
+    "Cell Phones & Accessories": {
+      "url": "https://www.amazon.com/gp/new-releases/wireless/ref=zg_bsnr_nav_wireless_0",
+      "subcategories": {
+        "Accessories": "https://www.amazon.com/gp/new-releases/wireless/2407755011/ref=zg_bsnr_nav_wireless_1",
+        "Cases, Holsters & Clips": "https://www.amazon.com/gp/new-releases/wireless/2407760011/ref=zg_bsnr_nav_wireless_1",
+        "Cell Phones": "https://www.amazon.com/gp/new-releases/wireless/7072561011/ref=zg_bsnr_nav_wireless_1",
+        "SIM Cards & Prepaid Minutes": "https://www.amazon.com/gp/new-releases/wireless/3345523011/ref=zg_bsnr_nav_wireless_1"
+      }
+    },
+    "Clothing, Shoes & Jewelry": {
+      "url": "https://www.amazon.com/gp/new-releases/fashion/ref=zg_bsnr_nav_fashion_0",
+      "subcategories": {
+        "Baby": "https://www.amazon.com/gp/new-releases/fashion/7147444011/ref=zg_bsnr_nav_fashion_1",
+        "Boys": "https://www.amazon.com/gp/new-releases/fashion/7147443011/ref=zg_bsnr_nav_fashion_1",
+        "Costumes & Accessories": "https://www.amazon.com/gp/new-releases/fashion/7586165011/ref=zg_bsnr_nav_fashion_1",
+        "Girls": "https://www.amazon.com/gp/new-releases/fashion/7147442011/ref=zg_bsnr_nav_fashion_1",
+        "Luggage & Travel Gear": "https://www.amazon.com/gp/new-releases/fashion/9479199011/ref=zg_bsnr_nav_fashion_1",
+        "Men": "https://www.amazon.com/gp/new-releases/fashion/7147441011/ref=zg_bsnr_nav_fashion_1",
+        "Novelty & More": "https://www.amazon.com/gp/new-releases/fashion/7147445011/ref=zg_bsnr_nav_fashion_1",
+        "Shoe, Jewelry & Watch Accessories": "https://www.amazon.com/gp/new-releases/fashion/7586146011/ref=zg_bsnr_nav_fashion_1",
+        "Sport Specific Clothing": "https://www.amazon.com/gp/new-releases/fashion/23575629011/ref=zg_bsnr_nav_fashion_1",
+        "Uniforms, Work & Safety": "https://www.amazon.com/gp/new-releases/fashion/7586144011/ref=zg_bsnr_nav_fashion_1",
+        "Women": "https://www.amazon.com/gp/new-releases/fashion/7147440011/ref=zg_bsnr_nav_fashion_1"
+      }
+    },
+    "Collectible Coins": {
+      "url": "https://www.amazon.com/gp/new-releases/coins/ref=zg_bsnr_nav_coins_0",
+      "subcategories": {
+        "Coin Sets": "https://www.amazon.com/gp/new-releases/coins/9003136011/ref=zg_bsnr_nav_coins_1",
+        "Individual Coins": "https://www.amazon.com/gp/new-releases/coins/9003133011/ref=zg_bsnr_nav_coins_1"
+      }
+    },
+    "Computers & Accessories": {
+      "url": "https://www.amazon.com/gp/new-releases/pc/ref=zg_bsnr_nav_pc_0",
+      "subcategories": {
+        "Computer Accessories & Peripherals": "https://www.amazon.com/gp/new-releases/pc/172456/ref=zg_bsnr_nav_pc_1",
+        "Computer Components": "https://www.amazon.com/gp/new-releases/pc/193870011/ref=zg_bsnr_nav_pc_1",
+        "Data Storage": "https://www.amazon.com/gp/new-releases/pc/1292110011/ref=zg_bsnr_nav_pc_1",
+        "Desktops": "https://www.amazon.com/gp/new-releases/pc/565098/ref=zg_bsnr_nav_pc_1",
+        "External Components": "https://www.amazon.com/gp/new-releases/pc/3012292011/ref=zg_bsnr_nav_pc_1",
+        "Laptop Accessories": "https://www.amazon.com/gp/new-releases/pc/3011391011/ref=zg_bsnr_nav_pc_1",
+        "Laptops": "https://www.amazon.com/gp/new-releases/pc/565108/ref=zg_bsnr_nav_pc_1",
+        "Monitors": "https://www.amazon.com/gp/new-releases/pc/1292115011/ref=zg_bsnr_nav_pc_1",
+        "Networking Products": "https://www.amazon.com/gp/new-releases/pc/172504/ref=zg_bsnr_nav_pc_1",
+        "Printers": "https://www.amazon.com/gp/new-releases/pc/172635/ref=zg_bsnr_nav_pc_1",
+        "Routers": "https://www.amazon.com/gp/new-releases/pc/300189/ref=zg_bsnr_nav_pc_1",
+        "Scanners": "https://www.amazon.com/gp/new-releases/pc/172584/ref=zg_bsnr_nav_pc_1",
+        "Servers": "https://www.amazon.com/gp/new-releases/pc/11036071/ref=zg_bsnr_nav_pc_1",
+        "Tablet Accessories": "https://www.amazon.com/gp/new-releases/pc/2348628011/ref=zg_bsnr_nav_pc_1",
+        "Tablets": "https://www.amazon.com/gp/new-releases/pc/1232597011/ref=zg_bsnr_nav_pc_1",
+        "Warranties & Services": "https://www.amazon.com/gp/new-releases/pc/16285851/ref=zg_bsnr_nav_pc_1"
+      }
+    },
+    "Digital Educational Resources": {
+      "url": "https://www.amazon.com/gp/new-releases/digital-educational-resources/ref=zg_bsnr_nav_digital-educational-resources_0",
+      "subcategories": {
+        "Amazon Devices & Accessories": "https://www.amazon.com/gp/new-releases/amazon-devices/ref=zg_bsnr_nav_amazon-devices_0_digital-educational-resources",
+        "Amazon Renewed": "https://www.amazon.com/gp/new-releases/amazon-renewed/ref=zg_bsnr_nav_amazon-renewed_0_digital-educational-resources",
+        "Appliances": "https://www.amazon.com/gp/new-releases/appliances/ref=zg_bsnr_nav_appliances_0_digital-educational-resources",
+        "Apps & Games": "https://www.amazon.com/gp/new-releases/mobile-apps/ref=zg_bsnr_nav_mobile-apps_0_digital-educational-resources",
+        "Arts, Crafts & Sewing": "https://www.amazon.com/gp/new-releases/arts-crafts/ref=zg_bsnr_nav_arts-crafts_0_digital-educational-resources",
+        "Audible Books & Originals": "https://www.amazon.com/gp/new-releases/audible/ref=zg_bsnr_nav_audible_0_digital-educational-resources",
+        "Automotive": "https://www.amazon.com/gp/new-releases/automotive/ref=zg_bsnr_nav_automotive_0_digital-educational-resources",
+        "Baby": "https://www.amazon.com/gp/new-releases/baby-products/ref=zg_bsnr_nav_baby-products_0_digital-educational-resources",
+        "Beauty & Personal Care": "https://www.amazon.com/gp/new-releases/beauty/ref=zg_bsnr_nav_beauty_0_digital-educational-resources",
+        "Books": "https://www.amazon.com/gp/new-releases/books/ref=zg_bsnr_nav_books_0_digital-educational-resources",
+        "Camera & Photo Products": "https://www.amazon.com/gp/new-releases/photo/ref=zg_bsnr_nav_photo_0_digital-educational-resources",
+        "CDs & Vinyl": "https://www.amazon.com/gp/new-releases/music/ref=zg_bsnr_nav_music_0_digital-educational-resources",
+        "Cell Phones & Accessories": "https://www.amazon.com/gp/new-releases/wireless/ref=zg_bsnr_nav_wireless_0_digital-educational-resources",
+        "Clothing, Shoes & Jewelry": "https://www.amazon.com/gp/new-releases/fashion/ref=zg_bsnr_nav_fashion_0_digital-educational-resources",
+        "Collectible Coins": "https://www.amazon.com/gp/new-releases/coins/ref=zg_bsnr_nav_coins_0_digital-educational-resources",
+        "Computers & Accessories": "https://www.amazon.com/gp/new-releases/pc/ref=zg_bsnr_nav_pc_0_digital-educational-resources",
+        "Digital Music": "https://www.amazon.com/gp/new-releases/dmusic/ref=zg_bsnr_nav_dmusic_0_digital-educational-resources",
+        "Electronics": "https://www.amazon.com/gp/new-releases/electronics/ref=zg_bsnr_nav_electronics_0_digital-educational-resources",
+        "Entertainment Collectibles": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/ref=zg_bsnr_nav_entertainment-collectibles_0_digital-educational-resources",
+        "Handmade Products": "https://www.amazon.com/gp/new-releases/handmade/ref=zg_bsnr_nav_handmade_0_digital-educational-resources",
+        "Home & Kitchen": "https://www.amazon.com/gp/new-releases/home-garden/ref=zg_bsnr_nav_home-garden_0_digital-educational-resources",
+        "Kindle Store": "https://www.amazon.com/gp/new-releases/digital-text/ref=zg_bsnr_nav_digital-text_0_digital-educational-resources",
+        "Kitchen & Dining": "https://www.amazon.com/gp/new-releases/kitchen/ref=zg_bsnr_nav_kitchen_0_digital-educational-resources",
+        "Movies & TV": "https://www.amazon.com/gp/new-releases/movies-tv/ref=zg_bsnr_nav_movies-tv_0_digital-educational-resources",
+        "Musical Instruments": "https://www.amazon.com/gp/new-releases/musical-instruments/ref=zg_bsnr_nav_musical-instruments_0_digital-educational-resources",
+        "Office Products": "https://www.amazon.com/gp/new-releases/office-products/ref=zg_bsnr_nav_office-products_0_digital-educational-resources",
+        "Patio, Lawn & Garden": "https://www.amazon.com/gp/new-releases/lawn-garden/ref=zg_bsnr_nav_lawn-garden_0_digital-educational-resources",
+        "Pet Supplies": "https://www.amazon.com/gp/new-releases/pet-supplies/ref=zg_bsnr_nav_pet-supplies_0_digital-educational-resources",
+        "Sports & Outdoors": "https://www.amazon.com/gp/new-releases/sporting-goods/ref=zg_bsnr_nav_sporting-goods_0_digital-educational-resources",
+        "Sports Collectibles": "https://www.amazon.com/gp/new-releases/sports-collectibles/ref=zg_bsnr_nav_sports-collectibles_0_digital-educational-resources",
+        "Tools & Home Improvement": "https://www.amazon.com/gp/new-releases/hi/ref=zg_bsnr_nav_hi_0_digital-educational-resources",
+        "Toys & Games": "https://www.amazon.com/gp/new-releases/toys-and-games/ref=zg_bsnr_nav_toys-and-games_0_digital-educational-resources",
+        "Unique Finds": "https://www.amazon.com/gp/new-releases/boost/ref=zg_bsnr_nav_boost_0_digital-educational-resources",
+        "Video Games": "https://www.amazon.com/gp/new-releases/videogames/ref=zg_bsnr_nav_videogames_0_digital-educational-resources"
+      }
+    },
+    "Digital Music": {
+      "url": "https://www.amazon.com/gp/new-releases/dmusic/ref=zg_bsnr_nav_dmusic_0",
+      "subcategories": {
+        "Albums": "https://www.amazon.com/gp/new-releases/dmusic/digital-music-album/ref=zg_bsnr_nav_dmusic_1",
+        "Songs": "https://www.amazon.com/gp/new-releases/dmusic/digital-music-track/ref=zg_bsnr_nav_dmusic_1"
+      }
+    },
+    "Electronics": {
+      "url": "https://www.amazon.com/gp/new-releases/electronics/ref=zg_bsnr_nav_electronics_0",
+      "subcategories": {
+        "Accessories & Supplies": "https://www.amazon.com/gp/new-releases/electronics/281407/ref=zg_bsnr_nav_electronics_1",
+        "Camera & Photo": "https://www.amazon.com/gp/new-releases/electronics/502394/ref=zg_bsnr_nav_electronics_1",
+        "Car Electronics": "https://www.amazon.com/gp/new-releases/electronics/1077068/ref=zg_bsnr_nav_electronics_1",
+        "Cell Phones & Accessories": "https://www.amazon.com/gp/new-releases/electronics/2811119011/ref=zg_bsnr_nav_electronics_1",
+        "Computers & Accessories": "https://www.amazon.com/gp/new-releases/electronics/541966/ref=zg_bsnr_nav_electronics_1",
+        "GPS & Navigation": "https://www.amazon.com/gp/new-releases/electronics/172526/ref=zg_bsnr_nav_electronics_1",
+        "Headphones": "https://www.amazon.com/gp/new-releases/electronics/172541/ref=zg_bsnr_nav_electronics_1",
+        "Home Audio & Theater": "https://www.amazon.com/gp/new-releases/electronics/667846011/ref=zg_bsnr_nav_electronics_1",
+        "Marine Electronics": "https://www.amazon.com/gp/new-releases/electronics/319574011/ref=zg_bsnr_nav_electronics_1",
+        "Office Electronics": "https://www.amazon.com/gp/new-releases/electronics/172574/ref=zg_bsnr_nav_electronics_1",
+        "Portable Audio & Video": "https://www.amazon.com/gp/new-releases/electronics/172623/ref=zg_bsnr_nav_electronics_1",
+        "Security & Surveillance": "https://www.amazon.com/gp/new-releases/electronics/524136/ref=zg_bsnr_nav_electronics_1",
+        "Service & Replacement Plans": "https://www.amazon.com/gp/new-releases/electronics/16285901/ref=zg_bsnr_nav_electronics_1",
+        "Televisions & Video": "https://www.amazon.com/gp/new-releases/electronics/1266092011/ref=zg_bsnr_nav_electronics_1",
+        "Video Game Consoles & Accessories": "https://www.amazon.com/gp/new-releases/electronics/7926841011/ref=zg_bsnr_nav_electronics_1",
+        "Video Projectors": "https://www.amazon.com/gp/new-releases/electronics/300334/ref=zg_bsnr_nav_electronics_1",
+        "Wearable Technology": "https://www.amazon.com/gp/new-releases/electronics/10048700011/ref=zg_bsnr_nav_electronics_1",
+        "eBook Readers & Accessories": "https://www.amazon.com/gp/new-releases/electronics/2642125011/ref=zg_bsnr_nav_electronics_1"
+      }
+    },
+    "Entertainment Collectibles": {
+      "url": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/ref=zg_bsnr_nav_entertainment-collectibles_0",
+      "subcategories": {
+        "Animation": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/7463352011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Apparel": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/5263598011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Artwork By Celebrities": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/6250511011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Backstage Passes": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/5263599011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Books": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/5263600011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Comic Art": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/7463351011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Comic Books": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/11873140011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Contracts": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/5263604011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Correspondence": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/5263605011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Cut Signatures": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/5931157011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Figurines": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/19419881011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Flyers": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/5263607011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Framed Record Award Sets": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/5525078011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Lobby Cards": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/10434532011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Magazines": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/5263609011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Movies & Music": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/10394942011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Musical Instruments": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/5263608011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Photographs": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/5263611011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Plates": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/5263612011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Playbills": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/5263613011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Postcards": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/5263614011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Prints & Posters": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/5227492011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Programs": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/5263615011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Props": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/5263616011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Publicity Photo Cards": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/5263617011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Scripts": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/5263618011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Sheet Music": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/5263619011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Signed Personal Checks": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/5263610011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Ticket Stubs": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/5263620011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Trading Cards": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/5263621011/ref=zg_bsnr_nav_entertainment-collectibles_1",
+        "Wardrobe Items": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/5263624011/ref=zg_bsnr_nav_entertainment-collectibles_1"
+      }
+    },
+    "Handmade Products": {
+      "url": "https://www.amazon.com/gp/new-releases/handmade/ref=zg_bsnr_nav_handmade_0",
+      "subcategories": {
+        "Handmade Baby": "https://www.amazon.com/gp/new-releases/handmade/121190737011/ref=zg_bsnr_nav_handmade_1",
+        "Handmade Beauty & Personal Care": "https://www.amazon.com/gp/new-releases/handmade/121190632011/ref=zg_bsnr_nav_handmade_1",
+        "Handmade Clothing & Accessories": "https://www.amazon.com/gp/new-releases/handmade/121190502011/ref=zg_bsnr_nav_handmade_1",
+        "Handmade Home Décor": "https://www.amazon.com/gp/new-releases/handmade/121190508011/ref=zg_bsnr_nav_handmade_1",
+        "Handmade Jewelry": "https://www.amazon.com/gp/new-releases/handmade/121179460011/ref=zg_bsnr_nav_handmade_1",
+        "Handmade Kitchen & Dining": "https://www.amazon.com/gp/new-releases/handmade/121190509011/ref=zg_bsnr_nav_handmade_1",
+        "Handmade Pet Supplies": "https://www.amazon.com/gp/new-releases/handmade/121190752011/ref=zg_bsnr_nav_handmade_1",
+        "Handmade Stationery & Party Supplies": "https://www.amazon.com/gp/new-releases/handmade/121190727011/ref=zg_bsnr_nav_handmade_1",
+        "Handmade Toys & Games": "https://www.amazon.com/gp/new-releases/handmade/121190630011/ref=zg_bsnr_nav_handmade_1"
+      }
+    },
+    "Home & Kitchen": {
+      "url": "https://www.amazon.com/gp/new-releases/home-garden/ref=zg_bsnr_nav_home-garden_0",
+      "subcategories": {
+        "Bath": "https://www.amazon.com/gp/new-releases/home-garden/1063236/ref=zg_bsnr_nav_home-garden_1",
+        "Bedding": "https://www.amazon.com/gp/new-releases/home-garden/1063252/ref=zg_bsnr_nav_home-garden_1",
+        "Cleaning Supplies": "https://www.amazon.com/gp/new-releases/home-garden/10802561/ref=zg_bsnr_nav_home-garden_1",
+        "Furniture": "https://www.amazon.com/gp/new-releases/home-garden/1063306/ref=zg_bsnr_nav_home-garden_1",
+        "Heating, Cooling & Air Quality": "https://www.amazon.com/gp/new-releases/home-garden/3206324011/ref=zg_bsnr_nav_home-garden_1",
+        "Home Décor": "https://www.amazon.com/gp/new-releases/home-garden/1063278/ref=zg_bsnr_nav_home-garden_1",
+        "Irons & Steamers": "https://www.amazon.com/gp/new-releases/home-garden/510240/ref=zg_bsnr_nav_home-garden_1",
+        "Kids' Home Store": "https://www.amazon.com/gp/new-releases/home-garden/3206325011/ref=zg_bsnr_nav_home-garden_1",
+        "Kitchen & Dining": "https://www.amazon.com/gp/new-releases/home-garden/284507/ref=zg_bsnr_nav_home-garden_1",
+        "Party Supplies": "https://www.amazon.com/gp/new-releases/home-garden/901590/ref=zg_bsnr_nav_home-garden_1",
+        "Seasonal Décor": "https://www.amazon.com/gp/new-releases/home-garden/13679381/ref=zg_bsnr_nav_home-garden_1",
+        "Storage & Organization": "https://www.amazon.com/gp/new-releases/home-garden/3610841/ref=zg_bsnr_nav_home-garden_1",
+        "Vacuums & Floor Care": "https://www.amazon.com/gp/new-releases/home-garden/510106/ref=zg_bsnr_nav_home-garden_1",
+        "Wall Décor": "https://www.amazon.com/gp/new-releases/home-garden/3736081/ref=zg_bsnr_nav_home-garden_1"
+      }
+    },
+    "Kindle Store": {
+      "url": "https://www.amazon.com/gp/new-releases/digital-text/ref=zg_bsnr_nav_digital-text_0",
+      "subcategories": {
+        "Kindle Nonfiction Singles": "https://www.amazon.com/gp/new-releases/digital-text/5688113011/ref=zg_bsnr_nav_digital-text_1",
+        "Kindle Short Reads": "https://www.amazon.com/gp/new-releases/digital-text/8584457011/ref=zg_bsnr_nav_digital-text_1",
+        "Kindle Singles": "https://www.amazon.com/gp/new-releases/digital-text/2486013011/ref=zg_bsnr_nav_digital-text_1",
+        "Kindle eBooks": "https://www.amazon.com/gp/new-releases/digital-text/154606011/ref=zg_bsnr_nav_digital-text_1",
+        "Prime Reading": "https://www.amazon.com/gp/new-releases/digital-text/15195176011/ref=zg_bsnr_nav_digital-text_1",
+        "Whispersync for Voice": "https://www.amazon.com/gp/new-releases/digital-text/5744819011/ref=zg_bsnr_nav_digital-text_1"
+      }
+    },
+    "Kitchen & Dining": {
+      "url": "https://www.amazon.com/gp/new-releases/kitchen/ref=zg_bsnr_nav_kitchen_0",
+      "subcategories": {
+        "Bakeware": "https://www.amazon.com/gp/new-releases/kitchen/289668/ref=zg_bsnr_nav_kitchen_1",
+        "Bar Tools & Drinkware": "https://www.amazon.com/gp/new-releases/kitchen/289728/ref=zg_bsnr_nav_kitchen_1",
+        "Coffee, Tea & Espresso Appliances": "https://www.amazon.com/gp/new-releases/kitchen/289742/ref=zg_bsnr_nav_kitchen_1",
+        "Cookware": "https://www.amazon.com/gp/new-releases/kitchen/289814/ref=zg_bsnr_nav_kitchen_1",
+        "Dining & Entertaining": "https://www.amazon.com/gp/new-releases/kitchen/13162311/ref=zg_bsnr_nav_kitchen_1",
+        "Home Brewing & Wine Making": "https://www.amazon.com/gp/new-releases/kitchen/979832011/ref=zg_bsnr_nav_kitchen_1",
+        "Kitchen Utensils & Gadgets": "https://www.amazon.com/gp/new-releases/kitchen/289754/ref=zg_bsnr_nav_kitchen_1",
+        "Small Appliances": "https://www.amazon.com/gp/new-releases/kitchen/289913/ref=zg_bsnr_nav_kitchen_1",
+        "Storage & Organization": "https://www.amazon.com/gp/new-releases/kitchen/510136/ref=zg_bsnr_nav_kitchen_1",
+        "Wine Accessories": "https://www.amazon.com/gp/new-releases/kitchen/13299291/ref=zg_bsnr_nav_kitchen_1"
+      }
+    },
+    "Movies & TV": {
+      "url": "https://www.amazon.com/gp/new-releases/movies-tv/ref=zg_bsnr_nav_movies-tv_0",
+      "subcategories": {
+        "Blu-ray": "https://www.amazon.com/gp/new-releases/movies-tv/2958935011/ref=zg_bsnr_nav_movies-tv_1",
+        "DVD": "https://www.amazon.com/gp/new-releases/movies-tv/2958934011/ref=zg_bsnr_nav_movies-tv_1",
+        "Prime Video": "https://www.amazon.com/gp/new-releases/movies-tv/2958933011/ref=zg_bsnr_nav_movies-tv_1"
+      }
+    },
+    "Musical Instruments": {
+      "url": "https://www.amazon.com/gp/new-releases/musical-instruments/ref=zg_bsnr_nav_musical-instruments_0",
+      "subcategories": {
+        "Amplifiers & Effects": "https://www.amazon.com/gp/new-releases/musical-instruments/8882494011/ref=zg_bsnr_nav_musical-instruments_1",
+        "Band & Orchestra": "https://www.amazon.com/gp/new-releases/musical-instruments/405758011/ref=zg_bsnr_nav_musical-instruments_1",
+        "Bass Guitars": "https://www.amazon.com/gp/new-releases/musical-instruments/11971311/ref=zg_bsnr_nav_musical-instruments_1",
+        "DJ, Electronic Music & Karaoke": "https://www.amazon.com/gp/new-releases/musical-instruments/11973881/ref=zg_bsnr_nav_musical-instruments_1",
+        "Drums & Percussion": "https://www.amazon.com/gp/new-releases/musical-instruments/11970241/ref=zg_bsnr_nav_musical-instruments_1",
+        "Guitars": "https://www.amazon.com/gp/new-releases/musical-instruments/11971241/ref=zg_bsnr_nav_musical-instruments_1",
+        "Instrument Accessories": "https://www.amazon.com/gp/new-releases/musical-instruments/11965871/ref=zg_bsnr_nav_musical-instruments_1",
+        "Keyboards": "https://www.amazon.com/gp/new-releases/musical-instruments/11969981/ref=zg_bsnr_nav_musical-instruments_1",
+        "Live Sound & Stage": "https://www.amazon.com/gp/new-releases/musical-instruments/405757011/ref=zg_bsnr_nav_musical-instruments_1",
+        "Recording Equipment": "https://www.amazon.com/gp/new-releases/musical-instruments/11973111/ref=zg_bsnr_nav_musical-instruments_1",
+        "Ukuleles, Mandolins & Banjos": "https://www.amazon.com/gp/new-releases/musical-instruments/14733114011/ref=zg_bsnr_nav_musical-instruments_1"
+      }
+    },
+    "Office Products": {
+      "url": "https://www.amazon.com/gp/new-releases/office-products/ref=zg_bsnr_nav_office-products_0",
+      "subcategories": {
+        "Education & Crafts": "https://www.amazon.com/gp/new-releases/office-products/12899801/ref=zg_bsnr_nav_office-products_1",
+        "Envelopes, Mailers & Shipping Supplies": "https://www.amazon.com/gp/new-releases/office-products/1068972/ref=zg_bsnr_nav_office-products_1",
+        "Office Electronics": "https://www.amazon.com/gp/new-releases/office-products/172574/ref=zg_bsnr_nav_office-products_1",
+        "Office Furniture & Accessories": "https://www.amazon.com/gp/new-releases/office-products/1069102/ref=zg_bsnr_nav_office-products_1",
+        "Office Lighting": "https://www.amazon.com/gp/new-releases/office-products/1068956/ref=zg_bsnr_nav_office-products_1",
+        "Office Supplies": "https://www.amazon.com/gp/new-releases/office-products/1069242/ref=zg_bsnr_nav_office-products_1",
+        "Presentation Boards": "https://www.amazon.com/gp/new-releases/office-products/1069254/ref=zg_bsnr_nav_office-products_1"
+      }
+    },
+    "Patio, Lawn & Garden": {
+      "url": "https://www.amazon.com/gp/new-releases/lawn-garden/ref=zg_bsnr_nav_lawn-garden_0",
+      "subcategories": {
+        "Backyard Birding & Wildlife": "https://www.amazon.com/gp/new-releases/lawn-garden/553632/ref=zg_bsnr_nav_lawn-garden_1",
+        "Farm & Ranch": "https://www.amazon.com/gp/new-releases/lawn-garden/4619352011/ref=zg_bsnr_nav_lawn-garden_1",
+        "Gardening": "https://www.amazon.com/gp/new-releases/lawn-garden/3610851/ref=zg_bsnr_nav_lawn-garden_1",
+        "Generators & Portable Power": "https://www.amazon.com/gp/new-releases/lawn-garden/552808/ref=zg_bsnr_nav_lawn-garden_1",
+        "Grills & Outdoor Cooking": "https://www.amazon.com/gp/new-releases/lawn-garden/553760/ref=zg_bsnr_nav_lawn-garden_1",
+        "Mowers & Outdoor Power Tools": "https://www.amazon.com/gp/new-releases/lawn-garden/551242/ref=zg_bsnr_nav_lawn-garden_1",
+        "Outdoor Décor": "https://www.amazon.com/gp/new-releases/lawn-garden/553788/ref=zg_bsnr_nav_lawn-garden_1",
+        "Outdoor Heating": "https://www.amazon.com/gp/new-releases/lawn-garden/13638732011/ref=zg_bsnr_nav_lawn-garden_1",
+        "Outdoor Storage": "https://www.amazon.com/gp/new-releases/lawn-garden/13400641/ref=zg_bsnr_nav_lawn-garden_1",
+        "Patio Furniture & Accessories": "https://www.amazon.com/gp/new-releases/lawn-garden/553824/ref=zg_bsnr_nav_lawn-garden_1",
+        "Pest Control": "https://www.amazon.com/gp/new-releases/lawn-garden/553844/ref=zg_bsnr_nav_lawn-garden_1",
+        "Pools, Hot Tubs & Supplies": "https://www.amazon.com/gp/new-releases/lawn-garden/1272941011/ref=zg_bsnr_nav_lawn-garden_1",
+        "Snow Removal": "https://www.amazon.com/gp/new-releases/lawn-garden/3043471/ref=zg_bsnr_nav_lawn-garden_1"
+      }
+    },
+    "Pet Supplies": {
+      "url": "https://www.amazon.com/gp/new-releases/pet-supplies/ref=zg_bsnr_nav_pet-supplies_0",
+      "subcategories": {
+        "Birds": "https://www.amazon.com/gp/new-releases/pet-supplies/2975221011/ref=zg_bsnr_nav_pet-supplies_1",
+        "Cats": "https://www.amazon.com/gp/new-releases/pet-supplies/2975241011/ref=zg_bsnr_nav_pet-supplies_1",
+        "Dogs": "https://www.amazon.com/gp/new-releases/pet-supplies/2975312011/ref=zg_bsnr_nav_pet-supplies_1",
+        "Fish & Aquatic Pets": "https://www.amazon.com/gp/new-releases/pet-supplies/2975446011/ref=zg_bsnr_nav_pet-supplies_1",
+        "Horses": "https://www.amazon.com/gp/new-releases/pet-supplies/2975481011/ref=zg_bsnr_nav_pet-supplies_1",
+        "Reptiles & Amphibians": "https://www.amazon.com/gp/new-releases/pet-supplies/2975504011/ref=zg_bsnr_nav_pet-supplies_1",
+        "Small Animals": "https://www.amazon.com/gp/new-releases/pet-supplies/2975520011/ref=zg_bsnr_nav_pet-supplies_1"
+      }
+    },
+    "Sports & Outdoors": {
+      "url": "https://www.amazon.com/gp/new-releases/sporting-goods/ref=zg_bsnr_nav_sporting-goods_0",
+      "subcategories": {
+        "Accessories": "https://www.amazon.com/gp/new-releases/sporting-goods/3394801/ref=zg_bsnr_nav_sporting-goods_1",
+        "Exercise & Fitness": "https://www.amazon.com/gp/new-releases/sporting-goods/3407731/ref=zg_bsnr_nav_sporting-goods_1",
+        "Fan Shop": "https://www.amazon.com/gp/new-releases/sporting-goods/3386071/ref=zg_bsnr_nav_sporting-goods_1",
+        "Hunting & Fishing": "https://www.amazon.com/gp/new-releases/sporting-goods/706813011/ref=zg_bsnr_nav_sporting-goods_1",
+        "Memorabilia Display & Storage": "https://www.amazon.com/gp/new-releases/sporting-goods/2358921011/ref=zg_bsnr_nav_sporting-goods_1",
+        "Outdoor Recreation": "https://www.amazon.com/gp/new-releases/sporting-goods/706814011/ref=zg_bsnr_nav_sporting-goods_1",
+        "Sports": "https://www.amazon.com/gp/new-releases/sporting-goods/10971181011/ref=zg_bsnr_nav_sporting-goods_1",
+        "Sports Medicine": "https://www.amazon.com/gp/new-releases/sporting-goods/3422351/ref=zg_bsnr_nav_sporting-goods_1"
+      }
+    },
+    "Sports Collectibles": {
+      "url": "https://www.amazon.com/gp/new-releases/sports-collectibles/ref=zg_bsnr_nav_sports-collectibles_0",
+      "subcategories": {
+        "Balls": "https://www.amazon.com/gp/new-releases/sports-collectibles/3311044011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Baseball Bases": "https://www.amazon.com/gp/new-releases/sports-collectibles/5395827011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Bats": "https://www.amazon.com/gp/new-releases/sports-collectibles/3311045011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Bobbleheads": "https://www.amazon.com/gp/new-releases/sports-collectibles/3311046011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Books": "https://www.amazon.com/gp/new-releases/sports-collectibles/3311047011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Clothing & Uniforms": "https://www.amazon.com/gp/new-releases/sports-collectibles/7702506011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Cut Signatures": "https://www.amazon.com/gp/new-releases/sports-collectibles/5931158011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Diecast Cars": "https://www.amazon.com/gp/new-releases/sports-collectibles/7702514011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Figurines": "https://www.amazon.com/gp/new-releases/sports-collectibles/7702516011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Flags & Banners": "https://www.amazon.com/gp/new-releases/sports-collectibles/3311048011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Gloves": "https://www.amazon.com/gp/new-releases/sports-collectibles/3311051011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Golf Clubs": "https://www.amazon.com/gp/new-releases/sports-collectibles/3311052011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Hats": "https://www.amazon.com/gp/new-releases/sports-collectibles/3311053011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Helmets": "https://www.amazon.com/gp/new-releases/sports-collectibles/3311054011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Hockey Pucks": "https://www.amazon.com/gp/new-releases/sports-collectibles/3311057011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Hockey Sticks & Blades": "https://www.amazon.com/gp/new-releases/sports-collectibles/3311058011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Jerseys": "https://www.amazon.com/gp/new-releases/sports-collectibles/3311061011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Lineup Cards": "https://www.amazon.com/gp/new-releases/sports-collectibles/5395826011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Magazines": "https://www.amazon.com/gp/new-releases/sports-collectibles/3311062011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Personal Checks": "https://www.amazon.com/gp/new-releases/sports-collectibles/5395829011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Photographs": "https://www.amazon.com/gp/new-releases/sports-collectibles/3311063011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Postcards & Index Cards": "https://www.amazon.com/gp/new-releases/sports-collectibles/3311064011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Prints & Posters": "https://www.amazon.com/gp/new-releases/sports-collectibles/3311067011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Publications & Media": "https://www.amazon.com/gp/new-releases/sports-collectibles/7702507011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Shoes": "https://www.amazon.com/gp/new-releases/sports-collectibles/3311068011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Stadium Components": "https://www.amazon.com/gp/new-releases/sports-collectibles/5395825011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Ticket Stubs": "https://www.amazon.com/gp/new-releases/sports-collectibles/3311069011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Trading Cards": "https://www.amazon.com/gp/new-releases/sports-collectibles/3311070011/ref=zg_bsnr_nav_sports-collectibles_1",
+        "Trophies": "https://www.amazon.com/gp/new-releases/sports-collectibles/5395823011/ref=zg_bsnr_nav_sports-collectibles_1"
+      }
+    },
+    "Tools & Home Improvement": {
+      "url": "https://www.amazon.com/gp/new-releases/hi/ref=zg_bsnr_nav_hi_0",
+      "subcategories": {
+        "Air Tools": "https://www.amazon.com/gp/new-releases/hi/120225786011/ref=zg_bsnr_nav_hi_1",
+        "Appliances": "https://www.amazon.com/gp/new-releases/hi/13397451/ref=zg_bsnr_nav_hi_1",
+        "Building Supplies": "https://www.amazon.com/gp/new-releases/hi/551240/ref=zg_bsnr_nav_hi_1",
+        "Electrical": "https://www.amazon.com/gp/new-releases/hi/495266/ref=zg_bsnr_nav_hi_1",
+        "Hardware": "https://www.amazon.com/gp/new-releases/hi/511228/ref=zg_bsnr_nav_hi_1",
+        "Kitchen & Bath Fixtures": "https://www.amazon.com/gp/new-releases/hi/3754161/ref=zg_bsnr_nav_hi_1",
+        "Lighting & Ceiling Fans": "https://www.amazon.com/gp/new-releases/hi/495224/ref=zg_bsnr_nav_hi_1",
+        "Measuring & Layout Tools": "https://www.amazon.com/gp/new-releases/hi/553244/ref=zg_bsnr_nav_hi_1",
+        "Paint, Wall Treatments & Supplies": "https://www.amazon.com/gp/new-releases/hi/228899/ref=zg_bsnr_nav_hi_1",
+        "Plumbing": "https://www.amazon.com/gp/new-releases/hi/13749581/ref=zg_bsnr_nav_hi_1",
+        "Power & Hand Tools": "https://www.amazon.com/gp/new-releases/hi/328182011/ref=zg_bsnr_nav_hi_1",
+        "Safety & Security": "https://www.amazon.com/gp/new-releases/hi/3180231/ref=zg_bsnr_nav_hi_1",
+        "Storage & Home Organization": "https://www.amazon.com/gp/new-releases/hi/13400631/ref=zg_bsnr_nav_hi_1"
+      }
+    },
+    "Toys & Games": {
+      "url": "https://www.amazon.com/gp/new-releases/toys-and-games/ref=zg_bsnr_nav_toys-and-games_0",
+      "subcategories": {
+        "Action & Toy Figures": "https://www.amazon.com/gp/new-releases/toys-and-games/165993011/ref=zg_bsnr_nav_toys-and-games_1",
+        "Arts & Crafts": "https://www.amazon.com/gp/new-releases/toys-and-games/166057011/ref=zg_bsnr_nav_toys-and-games_1",
+        "Baby & Toddler Toys": "https://www.amazon.com/gp/new-releases/toys-and-games/196601011/ref=zg_bsnr_nav_toys-and-games_1",
+        "Bikes, Skates & Ride-Ons": "https://www.amazon.com/gp/new-releases/toys-and-games/256994011/ref=zg_bsnr_nav_toys-and-games_1",
+        "Building & Construction Toys": "https://www.amazon.com/gp/new-releases/toys-and-games/166092011/ref=zg_bsnr_nav_toys-and-games_1",
+        "Collectible Card Games": "https://www.amazon.com/gp/new-releases/toys-and-games/166242011/ref=zg_bsnr_nav_toys-and-games_1",
+        "Dolls & Accessories": "https://www.amazon.com/gp/new-releases/toys-and-games/166118011/ref=zg_bsnr_nav_toys-and-games_1",
+        "Dressing Up & Costumes": "https://www.amazon.com/gp/new-releases/toys-and-games/166316011/ref=zg_bsnr_nav_toys-and-games_1",
+        "Electronics for Kids": "https://www.amazon.com/gp/new-releases/toys-and-games/166164011/ref=zg_bsnr_nav_toys-and-games_1",
+        "Games": "https://www.amazon.com/gp/new-releases/toys-and-games/166220011/ref=zg_bsnr_nav_toys-and-games_1",
+        "Learning & Education": "https://www.amazon.com/gp/new-releases/toys-and-games/166269011/ref=zg_bsnr_nav_toys-and-games_1",
+        "Musical Instruments": "https://www.amazon.com/gp/new-releases/toys-and-games/166326011/ref=zg_bsnr_nav_toys-and-games_1",
+        "Novelty & Gag Toys": "https://www.amazon.com/gp/new-releases/toys-and-games/166027011/ref=zg_bsnr_nav_toys-and-games_1",
+        "Party Supplies": "https://www.amazon.com/gp/new-releases/toys-and-games/1266203011/ref=zg_bsnr_nav_toys-and-games_1",
+        "Play Vehicles": "https://www.amazon.com/gp/new-releases/toys-and-games/23539911011/ref=zg_bsnr_nav_toys-and-games_1",
+        "Puppets & Puppet Theaters": "https://www.amazon.com/gp/new-releases/toys-and-games/166333011/ref=zg_bsnr_nav_toys-and-games_1",
+        "Puzzles": "https://www.amazon.com/gp/new-releases/toys-and-games/166359011/ref=zg_bsnr_nav_toys-and-games_1",
+        "Remote- & App-Controlled Toys": "https://www.amazon.com/gp/new-releases/toys-and-games/6925830011/ref=zg_bsnr_nav_toys-and-games_1",
+        "Sports & Outdoor Play": "https://www.amazon.com/gp/new-releases/toys-and-games/166420011/ref=zg_bsnr_nav_toys-and-games_1",
+        "Stuffed Animals & Toys": "https://www.amazon.com/gp/new-releases/toys-and-games/166461011/ref=zg_bsnr_nav_toys-and-games_1"
+      }
+    },
+    "Unique Finds": {
+      "url": "https://www.amazon.com/gp/new-releases/boost/ref=zg_bsnr_nav_boost_0",
+      "subcategories": {
+        "Amazon Devices & Accessories": "https://www.amazon.com/gp/new-releases/amazon-devices/ref=zg_bsnr_nav_amazon-devices_0_boost",
+        "Amazon Renewed": "https://www.amazon.com/gp/new-releases/amazon-renewed/ref=zg_bsnr_nav_amazon-renewed_0_boost",
+        "Appliances": "https://www.amazon.com/gp/new-releases/appliances/ref=zg_bsnr_nav_appliances_0_boost",
+        "Apps & Games": "https://www.amazon.com/gp/new-releases/mobile-apps/ref=zg_bsnr_nav_mobile-apps_0_boost",
+        "Arts, Crafts & Sewing": "https://www.amazon.com/gp/new-releases/arts-crafts/ref=zg_bsnr_nav_arts-crafts_0_boost",
+        "Audible Books & Originals": "https://www.amazon.com/gp/new-releases/audible/ref=zg_bsnr_nav_audible_0_boost",
+        "Automotive": "https://www.amazon.com/gp/new-releases/automotive/ref=zg_bsnr_nav_automotive_0_boost",
+        "Baby": "https://www.amazon.com/gp/new-releases/baby-products/ref=zg_bsnr_nav_baby-products_0_boost",
+        "Beauty & Personal Care": "https://www.amazon.com/gp/new-releases/beauty/ref=zg_bsnr_nav_beauty_0_boost",
+        "Books": "https://www.amazon.com/gp/new-releases/books/ref=zg_bsnr_nav_books_0_boost",
+        "Camera & Photo Products": "https://www.amazon.com/gp/new-releases/photo/ref=zg_bsnr_nav_photo_0_boost",
+        "CDs & Vinyl": "https://www.amazon.com/gp/new-releases/music/ref=zg_bsnr_nav_music_0_boost",
+        "Cell Phones & Accessories": "https://www.amazon.com/gp/new-releases/wireless/ref=zg_bsnr_nav_wireless_0_boost",
+        "Clothing, Shoes & Jewelry": "https://www.amazon.com/gp/new-releases/fashion/ref=zg_bsnr_nav_fashion_0_boost",
+        "Collectible Coins": "https://www.amazon.com/gp/new-releases/coins/ref=zg_bsnr_nav_coins_0_boost",
+        "Computers & Accessories": "https://www.amazon.com/gp/new-releases/pc/ref=zg_bsnr_nav_pc_0_boost",
+        "Digital Educational Resources": "https://www.amazon.com/gp/new-releases/digital-educational-resources/ref=zg_bsnr_nav_digital-educational-resources_0_boost",
+        "Digital Music": "https://www.amazon.com/gp/new-releases/dmusic/ref=zg_bsnr_nav_dmusic_0_boost",
+        "Electronics": "https://www.amazon.com/gp/new-releases/electronics/ref=zg_bsnr_nav_electronics_0_boost",
+        "Entertainment Collectibles": "https://www.amazon.com/gp/new-releases/entertainment-collectibles/ref=zg_bsnr_nav_entertainment-collectibles_0_boost",
+        "Handmade Products": "https://www.amazon.com/gp/new-releases/handmade/ref=zg_bsnr_nav_handmade_0_boost",
+        "Home & Kitchen": "https://www.amazon.com/gp/new-releases/home-garden/ref=zg_bsnr_nav_home-garden_0_boost",
+        "Kindle Store": "https://www.amazon.com/gp/new-releases/digital-text/ref=zg_bsnr_nav_digital-text_0_boost",
+        "Kitchen & Dining": "https://www.amazon.com/gp/new-releases/kitchen/ref=zg_bsnr_nav_kitchen_0_boost",
+        "Movies & TV": "https://www.amazon.com/gp/new-releases/movies-tv/ref=zg_bsnr_nav_movies-tv_0_boost",
+        "Musical Instruments": "https://www.amazon.com/gp/new-releases/musical-instruments/ref=zg_bsnr_nav_musical-instruments_0_boost",
+        "Office Products": "https://www.amazon.com/gp/new-releases/office-products/ref=zg_bsnr_nav_office-products_0_boost",
+        "Patio, Lawn & Garden": "https://www.amazon.com/gp/new-releases/lawn-garden/ref=zg_bsnr_nav_lawn-garden_0_boost",
+        "Pet Supplies": "https://www.amazon.com/gp/new-releases/pet-supplies/ref=zg_bsnr_nav_pet-supplies_0_boost",
+        "Sports & Outdoors": "https://www.amazon.com/gp/new-releases/sporting-goods/ref=zg_bsnr_nav_sporting-goods_0_boost",
+        "Sports Collectibles": "https://www.amazon.com/gp/new-releases/sports-collectibles/ref=zg_bsnr_nav_sports-collectibles_0_boost",
+        "Tools & Home Improvement": "https://www.amazon.com/gp/new-releases/hi/ref=zg_bsnr_nav_hi_0_boost",
+        "Toys & Games": "https://www.amazon.com/gp/new-releases/toys-and-games/ref=zg_bsnr_nav_toys-and-games_0_boost",
+        "Video Games": "https://www.amazon.com/gp/new-releases/videogames/ref=zg_bsnr_nav_videogames_0_boost"
+      }
+    },
+    "Video Games": {
+      "url": "https://www.amazon.com/gp/new-releases/videogames/ref=zg_bsnr_nav_videogames_0",
+      "subcategories": {
+        "Mac Games": "https://www.amazon.com/gp/new-releases/videogames/229647/ref=zg_bsnr_nav_videogames_1",
+        "Microconsoles": "https://www.amazon.com/gp/new-releases/videogames/19497043011/ref=zg_bsnr_nav_videogames_1",
+        "More Systems": "https://www.amazon.com/gp/new-releases/videogames/294940/ref=zg_bsnr_nav_videogames_1",
+        "Nintendo 3DS & 2DS": "https://www.amazon.com/gp/new-releases/videogames/2622269011/ref=zg_bsnr_nav_videogames_1",
+        "Nintendo DS": "https://www.amazon.com/gp/new-releases/videogames/11075831/ref=zg_bsnr_nav_videogames_1",
+        "Nintendo Switch": "https://www.amazon.com/gp/new-releases/videogames/16227128011/ref=zg_bsnr_nav_videogames_1",
+        "Nintendo Switch 2": "https://www.amazon.com/gp/new-releases/videogames/206234609011/ref=zg_bsnr_nav_videogames_1",
+        "PC Games": "https://www.amazon.com/gp/new-releases/videogames/229575/ref=zg_bsnr_nav_videogames_1",
+        "PlayStation 3": "https://www.amazon.com/gp/new-releases/videogames/14210751/ref=zg_bsnr_nav_videogames_1",
+        "PlayStation 4": "https://www.amazon.com/gp/new-releases/videogames/6427814011/ref=zg_bsnr_nav_videogames_1",
+        "PlayStation 5": "https://www.amazon.com/gp/new-releases/videogames/20972781011/ref=zg_bsnr_nav_videogames_1",
+        "PlayStation Vita": "https://www.amazon.com/gp/new-releases/videogames/3010556011/ref=zg_bsnr_nav_videogames_1",
+        "Sony PSP": "https://www.amazon.com/gp/new-releases/videogames/11075221/ref=zg_bsnr_nav_videogames_1",
+        "Virtual Reality": "https://www.amazon.com/gp/new-releases/videogames/21479453011/ref=zg_bsnr_nav_videogames_1",
+        "Wii": "https://www.amazon.com/gp/new-releases/videogames/14218901/ref=zg_bsnr_nav_videogames_1",
+        "Wii U": "https://www.amazon.com/gp/new-releases/videogames/3075112011/ref=zg_bsnr_nav_videogames_1",
+        "Xbox 360": "https://www.amazon.com/gp/new-releases/videogames/14220161/ref=zg_bsnr_nav_videogames_1",
+        "Xbox One": "https://www.amazon.com/gp/new-releases/videogames/6469269011/ref=zg_bsnr_nav_videogames_1",
+        "Xbox Series X": "https://www.amazon.com/gp/new-releases/videogames/20972798011/ref=zg_bsnr_nav_videogames_1"
+      }
+    }
+  }
+}
